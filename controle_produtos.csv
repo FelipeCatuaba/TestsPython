@@ -1,0 +1,6 @@
+ID_Produto,Nome_Produto,Preco,Quantidade_Estoque,Categoria
+1001,Notebook,3500.0,15,Eletrônicos
+1002,Mouse,85.5,120,Periféricos
+1003,Teclado,250.0,45,Periféricos
+1004,Monitor,1200.0,8,Eletrônicos
+1005,Webcam,320.0,32,Periféricos
